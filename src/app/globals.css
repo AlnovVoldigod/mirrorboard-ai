@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --bg-parchment: #f6f3ec;
+  --surface-card: #fffdf9;
+  --surface-muted: #efeae0;
+  --ink-charcoal: #1f1d1a;
+  --ink-stone: #5c554b;
+  --board-light: #eae1cf;
+  --board-dark: #9e8264;
+  --accent-emerald: #1f6e54;
+  --accent-amber: #c57b2a;
+  --accent-terracotta: #b84a39;
+  --border-warm: #dfd7c8;
+}
+
+body {
+  background-color: var(--bg-parchment);
+  color: var(--ink-charcoal);
+  font-family:
+    "Inter",
+    "Segoe UI",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family:
+    "Georgia",
+    "Cambria",
+    "Times New Roman",
+    Times,
+    serif;
+}
+
+.font-mono-telemetry {
+  font-family:
+    "JetBrains Mono",
+    "Cascadia Code",
+    "Consolas",
+    ui-monospace,
+    SFMono-Regular,
+    monospace;
+}
